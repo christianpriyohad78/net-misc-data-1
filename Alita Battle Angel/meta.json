@@ -1,0 +1,46 @@
+{
+  "title": "Alita Battle Angel",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alita Battle Angel.mp4",
+  "segmentTime": 7,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Alita Battle Angel.Indonesian.srt",
+      "cues": 1257,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Alita Battle Angel.English.srt",
+      "cues": 1480,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0437086",
+  "createdAt": "2026-12-19T21:33:41Z",
+  "imdbId": "tt0437086",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
